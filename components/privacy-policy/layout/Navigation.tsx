@@ -1,0 +1,64 @@
+export default function Navigation() {
+  return (
+    <nav aria-label="Main">
+      <ul className="menu__nav" data-ref="nav">
+        <li>
+          <a
+            className="menu__link"
+            href="/"
+            data-preview="latest"
+            data-module="reveal"
+            data-duration="0.8"
+            data-when="cue"
+            data-cue="menu:0.5"
+            data-delay="0.06"
+          >
+            Home
+          </a>
+        </li>
+        <li>
+          <a
+            className="menu__link"
+            href="/about"
+            data-preview="about"
+            data-module="reveal"
+            data-duration="0.8"
+            data-when="cue"
+            data-cue="menu:0.5"
+            data-delay="0.11"
+          >
+            About
+          </a>
+        </li>
+        <li>
+          <a
+            className="menu__link"
+            href="https://realethio.com/search-results/"
+            data-preview="projects"
+            data-module="reveal"
+            data-duration="0.8"
+            data-when="cue"
+            data-cue="menu:0.5"
+            data-delay="0.16"
+          >
+            Listings
+          </a>
+        </li>
+        <li>
+          <a
+            className="menu__link"
+            href="https://realethio.com/contact-us/"
+            data-preview="contact"
+            data-module="reveal"
+            data-duration="0.8"
+            data-when="cue"
+            data-cue="menu:0.5"
+            data-delay="0.2"
+          >
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+  );
+}
