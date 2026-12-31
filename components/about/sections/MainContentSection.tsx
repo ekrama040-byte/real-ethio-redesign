@@ -11,7 +11,7 @@ export default function MainContentSection() {
       <HeroSection />
       <IntroSection />
       <PhilosophySection />
-      <div className="about-dark">
+      <div className="relative text-ink">
         <StorySection />
         <DirectorsSection />
       </div>

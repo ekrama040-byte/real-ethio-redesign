@@ -148,8 +148,7 @@ export default function RealEthioHeroCanvas() {
   return (
     <canvas
       ref={canvasRef}
-      className="hero__video is-drawn"
-      style={{ opacity: 1 }}
+      className="is-drawn absolute inset-0 z-1 h-full w-full"
       aria-hidden="true"
     />
   );

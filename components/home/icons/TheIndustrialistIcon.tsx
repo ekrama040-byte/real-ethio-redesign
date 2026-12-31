@@ -1,11 +1,11 @@
 export default function TheIndustrialistIcon() {
   return (
     <svg
+      className="w-[min(280px,70vw)]"
       viewBox="0 0 320 44"
       fill="currentColor"
       role="img"
       aria-label="Real Ethio Licensed Agency"
-      style={{ width: "min(280px, 70vw)", height: "auto" }}
     >
       <text
         x="0"

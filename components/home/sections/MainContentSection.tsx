@@ -8,7 +8,7 @@ import TeamsSection from "@/components/home/sections/TeamsSection";
 export default function MainContentSection() {
   return (
     <main id="main">
-      <div className="hero-stage" data-module="hero-stage" data-theme="dark" data-video-seconds="11.958333">
+      <div className="hero-stage relative z-2 h-[calc(var(--video-scroll)+var(--wipe)-var(--wipe-overlap))] bg-transparent" data-module="hero-stage" data-theme="dark" data-video-seconds="11.958333">
         <HeroSection />
       </div>
       <HeroIntroBand />

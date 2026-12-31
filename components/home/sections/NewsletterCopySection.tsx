@@ -1,8 +1,8 @@
 export default function NewsletterCopySection() {
   return (
-    <div className="newsletter__copy" data-ref="copyA">
+    <div className="newsletter__copy flex flex-col gap-10 ml-[41.4vw] max-w-140 will-change-transform max-lg:items-center max-lg:mx-auto max-lg:text-center" data-ref="copyA">
       <h2
-        className="newsletter__heading t-2xl"
+        className="text-fluid-2xl font-normal leading-[1.26] tracking-display will-change-transform"
         data-ref="headA"
         data-module="reveal"
         data-when="cue"
@@ -14,7 +14,7 @@ export default function NewsletterCopySection() {
         added weekly.
       </h2>
       <p
-        className="newsletter__body t-base"
+        className="leading-lead text-pretty will-change-transform"
         data-ref="bodyA"
         data-module="reveal"
         data-reveal="lines"

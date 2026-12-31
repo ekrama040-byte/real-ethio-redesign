@@ -1,11 +1,10 @@
 export default function LaVidaGroupIcon() {
   return (
     <svg
-      className="brandmark__svg"
+      className="w-[170px] fill-current"
       viewBox="0 0 260 64"
       role="img"
       aria-label="Real Ethio - find your new home"
-      style={{ width: "170px", height: "auto" }}
     >
       <title>Real Ethio</title>
       {/* Left pitched house */}
