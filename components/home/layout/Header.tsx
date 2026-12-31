@@ -15,9 +15,9 @@ type NavItem = {
 
 const NAV_LINKS: NavItem[] = [
   { id: "home", label: "Home", href: "/", selector: ".hero-stage" },
-  { id: "process", label: "Process", href: "/#process", selector: "#process, .process" },
+  { id: "process", label: "About", href: "/#process", selector: "#process, .process" },
   { id: "residences", label: "Residences", href: "/#residences", selector: "#residences, .projects-stage" },
-  { id: "about", label: "About", href: "/about" },
+  // { id: "about", label: "About", href: "/about" },
   { id: "contact", label: "Contact", href: "#contact", selector: "#contact, footer.footer" },
 ];
 

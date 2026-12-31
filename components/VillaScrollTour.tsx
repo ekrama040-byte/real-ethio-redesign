@@ -2,12 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const START_FRAME = 3; // Starts at ezgif-frame-003.jpg (full-brightness opening title)
-const END_FRAME = 272; // Includes every frame through ezgif-frame-272.jpg
+const START_FRAME = 3; // Starts at ezgif-frame-003.webp (full-brightness opening title)
+const END_FRAME = 272; // Includes every frame through ezgif-frame-272.webp
 const TOTAL_FRAMES = END_FRAME - START_FRAME + 1; // 270 active frames
 
 const FRAME_PREFIX = "/frames/ezgif-frame-";
-const FRAME_EXT = ".jpg"; // change to ".webp" or ".png" if needed
+const FRAME_EXT = ".webp"; // change to ".webp" or ".png" if needed
 
 function getFrameSrc(index: number) {
   return `${FRAME_PREFIX}${String(START_FRAME + index).padStart(3, "0")}${FRAME_EXT}`;

@@ -6,7 +6,7 @@ export default function HeroSection() {
       <div className="hero__clip">
         <div className="hero__media" data-entrance-frame="">
           <img
-            src="/frames/ezgif-frame-001.jpg"
+            src="/frames/ezgif-frame-001.webp"
             alt="Luxury villa walkthrough in Addis Ababa curated by Real Ethio"
             width="1280"
             height="720"

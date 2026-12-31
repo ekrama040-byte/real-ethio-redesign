@@ -8,7 +8,7 @@ const TOTAL_FRAMES = END_FRAME - START_FRAME + 1;
 
 function frameSrc(index: number): string {
   const num = String(START_FRAME + index).padStart(3, "0");
-  return `/frames/ezgif-frame-${num}.jpg`;
+  return `/frames/ezgif-frame-${num}.webp`;
 }
 
 export default function RealEthioHeroCanvas() {
