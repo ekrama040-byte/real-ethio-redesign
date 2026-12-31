@@ -3,10 +3,10 @@ import LegalItem2 from "@/components/privacy-policy/ui/LegalItem2";
 
 export default function LegalSection() {
   return (
-    <section className="section legal" data-nav-tone="dark" aria-labelledby="legal-title">
-      <div className="container legal__grid">
+    <section className="legal relative min-h-svh pt-[calc(var(--spacing-section)+4rem)] pb-section text-ink" data-nav-tone="dark" aria-labelledby="legal-title">
+      <div className="grid grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-start gap-x-16 mx-auto w-full max-w-400 px-gutter max-lg:grid-cols-1 max-lg:gap-y-16">
         <h1
-          className="legal__title t-3xl t-headline"
+          className="top-[calc(var(--spacing-section)+4rem)] text-fluid-3xl font-semibold leading-heading tracking-display text-balance text-ink lg:sticky"
           id="legal-title"
           data-module="reveal"
           data-when="load"
@@ -14,17 +14,17 @@ export default function LegalSection() {
         >
           Privacy Policy
         </h1>
-        <ol className="legal__list">
-          <li className="legal__item">
-            <div className="legal__head">
-              <span className="legal__num" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
+        <ol className="grid gap-10 max-w-160">
+          <li className="grid gap-4">
+            <div className="flex items-baseline gap-4">
+              <span className="text-fluid-sm tabular-nums text-ink-muted" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
                 01
               </span>
-              <h2 className="legal__heading t-lg" data-module="reveal">
+              <h2 className="text-fluid-lg font-normal leading-[1.3] text-ink" data-module="reveal">
                 Collection of Information
               </h2>
             </div>
-            <div className="legal__body legal__prose t-base">
+            <div className="grid gap-4 text-pretty text-ink-muted">
               <p data-module="reveal" data-reveal="lines">
                 When you register your interest or make an enquiry, we may collect personal information such as your
                 name, email address, phone number, and any preferences you provide.
@@ -36,17 +36,17 @@ export default function LegalSection() {
             title="Use of Information"
             description="We use this information to respond to your enquiry, provide you with project updates, and send marketing communications (via email, phone, or SMS) where you have opted in."
           />
-          <li className="legal__item">
-            <hr className="legal__rule" aria-hidden="true" data-module="draw-line" />
-            <div className="legal__head">
-              <span className="legal__num" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
+          <li className="grid gap-4">
+            <hr className="mb-10 h-px w-full bg-line" aria-hidden="true" data-module="draw-line" />
+            <div className="flex items-baseline gap-4">
+              <span className="text-fluid-sm tabular-nums text-ink-muted" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
                 03
               </span>
-              <h2 className="legal__heading t-lg" data-module="reveal">
+              <h2 className="text-fluid-lg font-normal leading-[1.3] text-ink" data-module="reveal">
                 Cookies and Website Analytics
               </h2>
             </div>
-            <div className="legal__body legal__prose t-base">
+            <div className="grid gap-4 text-pretty text-ink-muted">
               <p data-module="reveal" data-reveal="lines">
                 When you visit our website, we use cookies and similar technologies to understand how the site is used
                 and to improve our marketing. These may collect information such as the pages you visit, how long you
@@ -55,17 +55,17 @@ export default function LegalSection() {
               <p data-module="reveal" data-reveal="lines">
                 We use:
               </p>
-              <ul data-module="reveal" data-reveal="self" data-y="16">
-                <li>
-                  <strong>Google Analytics</strong>, to measure visits and how our website is used.
+              <ul className="grid gap-3 pl-[1.1em]" data-module="reveal" data-reveal="self" data-y="16">
+                <li className="relative before:absolute before:top-[0.72em] before:left-[-1.1em] before:h-px before:w-[0.35em] before:bg-current">
+                  <strong className="font-semibold text-ink">Google Analytics</strong>, to measure visits and how our website is used.
                 </li>
-                <li>
-                  <strong>HubSpot</strong>, to understand how visitors use our website. If you make an enquiry or sign
+                <li className="relative before:absolute before:top-[0.72em] before:left-[-1.1em] before:h-px before:w-[0.35em] before:bg-current">
+                  <strong className="font-semibold text-ink">HubSpot</strong>, to understand how visitors use our website. If you make an enquiry or sign
                   up for updates, HubSpot links your visits to your contact details so we can follow up with relevant
                   information.
                 </li>
-                <li>
-                  <strong>Meta Pixel</strong>, to measure our advertising on Facebook and Instagram and to show relevant
+                <li className="relative before:absolute before:top-[0.72em] before:left-[-1.1em] before:h-px before:w-[0.35em] before:bg-current">
+                  <strong className="font-semibold text-ink">Meta Pixel</strong>, to measure our advertising on Facebook and Instagram and to show relevant
                   ads to people who have visited our website.
                 </li>
               </ul>

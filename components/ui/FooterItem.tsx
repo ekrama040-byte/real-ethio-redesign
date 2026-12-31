@@ -7,8 +7,8 @@ export type FooterItemProps = {
 
 export default function FooterItem({ link, label }: FooterItemProps) {
   return (
-    <li>
-      <a className="footer__link footer__link--caps" href={link} target="_blank" rel="noopener noreferrer">
+    <li className="max-lg:flex-none">
+      <a className="relative inline-flex items-center gap-4.5 text-fluid-base leading-[1.25] uppercase max-lg:gap-[0.3rem] max-lg:text-fluid-sm max-lg:whitespace-nowrap underline-grow" href={link} target="_blank" rel="noopener noreferrer">
         {label}
         <FooterArrowIcon />
       </a>

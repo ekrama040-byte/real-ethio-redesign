@@ -8,7 +8,8 @@ import NewsletterSection from "@/components/home/sections/NewsletterSection";
 export default function FeaturedProjectsSection() {
   return (
     <section
-      className="projects-stage"
+      id="residences"
+      className="projects-stage relative mt-[30vh] bg-transparent text-cream max-lg:mt-section lg:mb-[30vh] lg:h-svh lg:overflow-hidden"
       data-module="ground projects"
       data-ground="dark"
       data-theme="dark"
@@ -25,9 +26,9 @@ export default function FeaturedProjectsSection() {
       aria-label="Featured projects"
     >
       <ProjectsIntroSection />
-      <div className="projects__fade" data-ref="fade" aria-hidden="true" />
-      <div className="projects__track" data-ref="track">
-        <div className="projects__slides" data-ref="slides">
+      <div className="projects__fade z-4 h-[34vh] bg-linear-[180deg,#0000006b,#0000004d_22%,#00000029,#0000000f_70%,#00000004_88%,#0000] opacity-0 pointer-events-none max-lg:hidden lg:absolute lg:inset-x-0 lg:top-0" data-ref="fade" aria-hidden="true" />
+      <div className="lg:absolute lg:inset-0" data-ref="track">
+        <div className="projects__slides absolute inset-0 max-lg:relative max-lg:pb-section max-lg:after:absolute max-lg:after:inset-x-0 max-lg:after:bottom-0 max-lg:after:h-40 max-lg:after:bg-linear-[to_bottom,transparent,var(--lv-ground-dark)_55%] max-lg:after:pointer-events-none" data-ref="slides">
           <SlideSection />
           <SlideSection2 />
           <SlideSection3 />

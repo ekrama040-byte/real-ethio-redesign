@@ -1,6 +1,6 @@
 export default function GraphicIcon() {
   return (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" fill="currentColor" aria-hidden="true">
+    <svg className="w-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" fill="currentColor" aria-hidden="true">
       <text
         x="600"
         y="610"

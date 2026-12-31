@@ -183,7 +183,12 @@ function run(s: {
     for (const [k, v] of Object.entries(s.attrs ?? {})) el.setAttribute(k, v);
     if (s.src) {
       el.src = s.src;
-      el.onload = el.onerror = () => resolve();
+      el.onload = () => resolve();
+      el.onerror = () => {
+        // Without main.js nothing removes the loading screen or lays out the pinned sections: see app/globals.css.
+        if (s.module) document.documentElement.classList.add("no-engine");
+        resolve();
+      };
     } else el.textContent = s.code ?? "";
     // Where it sat on the site (scripts can read it: document.currentScript.parentElement).
     const parent = (s.parent && document.querySelector(s.parent)) || document.body;

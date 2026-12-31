@@ -6,17 +6,17 @@ export type LegalItemProps = {
 
 export default function LegalItem({ text, title, description }: LegalItemProps) {
   return (
-    <li className="legal__item">
-      <hr className="legal__rule" aria-hidden="true" data-module="draw-line" />
-      <div className="legal__head">
-        <span className="legal__num" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
+    <li className="grid gap-4">
+      <hr className="mb-10 h-px w-full bg-line" aria-hidden="true" data-module="draw-line" />
+      <div className="flex items-baseline gap-4">
+        <span className="text-fluid-sm tabular-nums text-ink-muted" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
           {text}
         </span>
-        <h2 className="legal__heading t-lg" data-module="reveal">
+        <h2 className="text-fluid-lg font-normal leading-[1.3] text-ink" data-module="reveal">
           {title}
         </h2>
       </div>
-      <div className="legal__body legal__prose t-base">
+      <div className="grid gap-4 text-pretty text-ink-muted">
         <p data-module="reveal" data-reveal="lines">
           {description}
         </p>

@@ -9,10 +9,10 @@ const legalItems2 = legalItems2Content as LegalItemProps[];
 
 export default function LegalSection() {
   return (
-    <section className="section legal" data-nav-tone="dark" aria-labelledby="legal-title">
-      <div className="container legal__grid">
+    <section className="legal relative min-h-svh pt-[calc(var(--spacing-section)+4rem)] pb-section text-ink" data-nav-tone="dark" aria-labelledby="legal-title">
+      <div className="grid grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-start gap-x-16 mx-auto w-full max-w-400 px-gutter max-lg:grid-cols-1 max-lg:gap-y-16">
         <h1
-          className="legal__title t-3xl t-headline"
+          className="top-[calc(var(--spacing-section)+4rem)] text-fluid-3xl font-semibold leading-heading tracking-display text-balance text-ink lg:sticky"
           id="legal-title"
           data-module="reveal"
           data-when="load"
@@ -20,17 +20,17 @@ export default function LegalSection() {
         >
           {"Terms & Conditions"}
         </h1>
-        <ol className="legal__list">
-          <li className="legal__item">
-            <div className="legal__head">
-              <span className="legal__num" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
+        <ol className="grid gap-10 max-w-160">
+          <li className="grid gap-4">
+            <div className="flex items-baseline gap-4">
+              <span className="text-fluid-sm tabular-nums text-ink-muted" aria-hidden="true" data-module="reveal" data-reveal="self" data-y="16">
                 01
               </span>
-              <h2 className="legal__heading t-lg" data-module="reveal">
+              <h2 className="text-fluid-lg font-normal leading-[1.3] text-ink" data-module="reveal">
                 About These Terms
               </h2>
             </div>
-            <div className="legal__body legal__prose t-base">
+            <div className="grid gap-4 text-pretty text-ink-muted">
               <p data-module="reveal" data-reveal="lines">
                 These terms apply to your use of this website, operated by Real Ethio. By using the website you agree
                 to them. If you do not agree, please do not use the website.
